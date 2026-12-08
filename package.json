@@ -332,7 +332,7 @@
     "@sveltejs/vite-plugin-svelte": "^7.3.2",
     "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@7.1.0-beta",
-    "@vitest/coverage-v8": "5.1.2",
+    "@vitest/coverage-v8": "catalog:",
     "@wooorm/starry-night": "^3.11.0",
     "dompurify": "^3.5.0",
     "happy-dom": "21.0.4",
@@ -342,8 +342,9 @@
     "svelte-check": "^4.7.9",
     "temml": "^0.14.0",
     "typescript": "^6.0.3",
-    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
-    "vite-plus": "1.9.0",
+    "vite": "catalog:",
+    "vite-plus": "catalog:",
+    "vitest": "catalog:",
     "vscode-oniguruma": "^2.0.1"
   },
   "peerDependencies": {
