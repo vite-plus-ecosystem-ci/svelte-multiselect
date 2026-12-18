@@ -332,7 +332,7 @@
     "@sveltejs/ts-content-mapper": "^0.2.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@types/node": "^26.6.12",
-    "@vitest/coverage-v8": "catalog:",
+    "@vitest/coverage-v8": "5.1.2",
     "@wooorm/starry-night": "^3.12.0",
     "dompurify": "^3.5.1",
     "happy-dom": "21.0.4",
@@ -343,9 +343,9 @@
     "temml": "^0.14.1",
     "tsrs": "7.1.0-rc.5",
     "typescript": "^6.0.3",
-    "vite": "catalog:",
-    "vite-plus": "catalog:",
-    "vitest": "catalog:",
+    "vite": "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.ef3dda5674d594cfc322d6630da10453ddef9fa0",
+    "vite-plus": "0.0.0-commit.ef3dda5674d594cfc322d6630da10453ddef9fa0",
+    "vitest": "5.1.2",
     "vscode-oniguruma": "^2.0.1"
   },
   "peerDependencies": {
